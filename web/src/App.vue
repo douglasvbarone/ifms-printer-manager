@@ -1,5 +1,6 @@
 <template>
   <v-app>
+    <migration-dialog />
     <v-main>
       <router-view v-slot="{ Component }">
         <keep-alive>
@@ -15,6 +16,7 @@ import { useRouter } from 'vue-router'
 import { useAppStore } from './store/appStore'
 import { onBeforeMount } from 'vue'
 import { BASE_URL } from './api'
+import MigrationDialog from './components/MigrationDialog.vue'
 
 const router = useRouter()
 const appStore = useAppStore()

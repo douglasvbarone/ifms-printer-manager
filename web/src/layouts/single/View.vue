@@ -1,5 +1,6 @@
 <template>
   <v-app>
+    <migration-banner />
     <v-progress-linear
       v-if="appStore.loadingPrinters"
       style="position: fixed; z-index: 9999"
@@ -24,6 +25,7 @@
 </template>
 
 <script lang="ts" setup>
+import MigrationBanner from '@/components/MigrationBanner.vue'
 import UserChip from '@/components/UserChip.vue'
 
 import { useAppStore } from '@/store/appStore'
